@@ -1,5 +1,5 @@
 <p align="center">
-    <header>Tech used @ GenFruit</header>
+    <strong>Tech used @ GenFruit</strong>
 </p>
 <p align="center">
     <a href="https://www.java.com" target="_blank" rel="noreferrer">
